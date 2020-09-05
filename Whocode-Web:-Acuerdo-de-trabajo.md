@@ -38,9 +38,9 @@ husky
 
 **UI-Testing:** Storybook
 
-**CSS:** styled-component + styled-system / sass 
+**CSS:** styled-component + styled-system 
 
-**Testing:** Jest + (react testing library / enzyme)
+**Testing:** Jest + react testing library 
 
 **CI:** Github Actions
 
