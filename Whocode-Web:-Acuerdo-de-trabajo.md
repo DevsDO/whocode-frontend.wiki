@@ -21,17 +21,17 @@ Forma de trabajo:
 
 ## Tecnologias. 
 
-**Principales:**
+**Principales:**  
 React  
 Gatsby
 
 **linters:**
 
-prettier(definicion)
-eslint- base Airbnb (definicion)
-stylelint
-editorconfig(definicion)
-husky
+prettier(definicion)  
+eslint-base-Airbnb (definicion)  
+stylelint  
+editorconfig(definicion)  
+husky 
 - pre-commit: prettier & eslint
 - pre-push: jest
 - post-push: gatsby build
