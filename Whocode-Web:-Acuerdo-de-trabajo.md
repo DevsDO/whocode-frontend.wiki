@@ -9,9 +9,9 @@ Forma de trabajo:
 
 ## Ramas:  
 - Para el nombramiento de las ramas, se tomar como nombre predefinido:   
-  - feature 
-  - issue 
-  - bug 
+  - feature: agregar alguna funcionalidad
+  - fix: reparar un error. 
+  - setup: instalación y configuración
 - Nombramientos:  
   - Para crear una rama de trabajo, se parte desde development. Ejemplo: development -> sperez/issue-90 
 (inicialmente)
